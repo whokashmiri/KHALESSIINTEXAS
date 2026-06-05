@@ -34,7 +34,7 @@ function Hero() {
       </motion.div>
       <motion.div initial={{ opacity: 0, scale: .92 }} animate={{ opacity: 1, scale: 1 }} transition={{ duration: 1 }} className="relative">
         <div className="absolute -inset-8 rounded-full bg-blush/30 blur-3xl" />
-        <img src={portrait} alt="Professional esthetician portrait" className="relative h-[580px] w-full rounded-[3rem] object-cover shadow-2xl" />
+        <img src={portrait} alt="Professional esthetician portrait" className="relative h-145 w-full rounded-[3rem] object-cover shadow-2xl" />
         <motion.div animate={{ y: [0, -18, 0] }} transition={{ repeat: Infinity, duration: 5 }} className="glass absolute -left-5 top-16 rounded-3xl p-5">
           <Sparkles className="mb-2 text-gold" /><p className="font-display text-2xl text-cocoa">Radiant Skin</p><p className="text-sm text-softbrown">Personalized glow plans</p>
         </motion.div>
@@ -49,7 +49,7 @@ function Hero() {
 function About() {
   return <section id="about" className="bg-white py-24">
     <div className="mx-auto grid max-w-7xl gap-12 px-5 lg:grid-cols-2">
-      <motion.img variants={fadeUp} initial="hidden" whileInView="show" viewport={{ once: true }} src={spa} alt="Luxury spa treatment room" className="h-[620px] w-full rounded-[3rem] object-cover shadow-2xl" />
+      <motion.img variants={fadeUp} initial="hidden" whileInView="show" viewport={{ once: true }} src={spa} alt="Luxury spa treatment room" className="h-155 w-full rounded-[3rem] object-cover shadow-2xl" />
       <motion.div variants={fadeUp} initial="hidden" whileInView="show" viewport={{ once: true }} className="flex flex-col justify-center">
         <p className="mb-3 text-xs font-bold uppercase tracking-[.35em] text-gold">Meet Khalessi</p>
         <h2 className="font-display text-5xl font-semibold text-cocoa md:text-6xl">A refined skincare philosophy built around you.</h2>
@@ -67,7 +67,7 @@ function Services() {
     <div className="mx-auto max-w-7xl px-5">
       <SectionTitle eyebrow="Signature Menu" title="Luxury Esthetic Services" text="From restorative facials to advanced skin therapies, every treatment is elevated, intentional, and tailored to your skin." />
       <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-3">
-        {services.map(({ category, items, icon: Icon }, idx) => <motion.div key={category} initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: idx * .05 }} whileHover={{ y: -8 }} className="glass rounded-[2rem] p-7">
+        {services.map(({ category, items, icon: Icon }, idx) => <motion.div key={category} initial={{ opacity: 0, y: 30 }} whileInView={{ opacity: 1, y: 0 }} viewport={{ once: true }} transition={{ delay: idx * .05 }} whileHover={{ y: -8 }} className="glass rounded-4xl p-7">
           <Icon className="mb-5 h-10 w-10 text-gold" />
           <h3 className="font-display text-3xl font-semibold text-cocoa">{category}</h3>
           <div className="mt-5 grid gap-2">
@@ -83,7 +83,7 @@ function Products() {
   return <section id="products" className="bg-white py-24">
     <div className="mx-auto grid max-w-7xl items-center gap-12 px-5 lg:grid-cols-2">
       <div>
-        <SectionTitle eyebrow="Retail Collection" title="Professional Skincare Products" text="I proudly retail premium skincare products from [INSERT BRAND NAME]. Products are sold directly through social media inquiries." />
+        <SectionTitle eyebrow="Retail Collection" title="Professional Skincare Products" text="I proudly retail premium skincare products from ONLY YOURX. Products are sold directly through social media inquiries." />
         <div className="grid gap-4 sm:grid-cols-2">
           {['Corrective serums','Barrier repair','Brightening support','Post-treatment care'].map((x) => <div key={x} className="glass rounded-3xl p-5"><p className="font-semibold text-cocoa">{x}</p><p className="mt-2 text-sm text-softbrown">Curated benefits for long-term glow and treatment results.</p></div>)}
         </div>
@@ -106,12 +106,12 @@ function SocialHub() {
         <p className="text-sm uppercase tracking-[.3em] text-gold">All socials in one scan</p>
         <h3 className="mt-3 font-display text-4xl font-semibold text-cocoa">Scan this QR for every profile</h3>
         <p className="mx-auto mt-4 max-w-2xl text-sm leading-7 text-softbrown">One QR code contains every social link so your visitors can open all profiles from a single scan.</p>
-        <div className="mx-auto mt-8 h-64 w-64 rounded-[2rem] bg-white p-6 shadow-xl">
+        <div className="mx-auto mt-8 h-64 w-64 rounded-4xl bg-white p-6 shadow-xl">
           <QRCodeSVG value={allSocialsValue} size={232} className="h-full w-full" />
         </div>
       </motion.div>
       <div className="grid gap-6 md:grid-cols-2 xl:grid-cols-5">
-        {socials.map(({ name, username, url, icon: Icon }) => <motion.a whileHover={{ y: -10, scale: 1.02 }} href={url} target="_blank" rel="noreferrer" key={name} className="glass rounded-[2rem] p-6 text-center">
+        {socials.map(({ name, username, url, icon: Icon }) => <motion.a whileHover={{ y: -10, scale: 1.02 }} href={url} target="_blank" rel="noreferrer" key={name} className="glass rounded-4xl p-6 text-center">
           <Icon className="mx-auto mb-4 h-9 w-9 text-gold" />
           <h3 className="font-display text-2xl text-cocoa">{name}</h3>
           <p className="mb-4 text-sm text-softbrown">{username}</p>
@@ -132,13 +132,13 @@ function Gallery() {
       <SectionTitle eyebrow="Results" title="Before & After Gallery" text="Browse transformation categories with a luxury masonry layout and immersive image preview." />
       <div className="mb-10 flex gap-3 overflow-x-auto pb-2 no-scrollbar">{cats.map(cat => <button onClick={() => setActive(cat)} key={cat} className={`shrink-0 rounded-full px-5 py-2 text-sm font-semibold ${active === cat ? 'gold-gradient text-white' : 'bg-cream text-cocoa'}`}>{cat}</button>)}</div>
       <div className="columns-1 gap-5 md:columns-2 lg:columns-3">
-        {images.map((img, i) => <motion.button layout key={img.src} onClick={() => setLightbox(img)} className="group mb-5 block overflow-hidden rounded-[2rem] bg-cream text-left shadow-lg">
+        {images.map((img, i) => <motion.button layout key={img.src} onClick={() => setLightbox(img)} className="group mb-5 block overflow-hidden rounded-4xl bg-cream text-left shadow-lg">
           <img src={img.src} alt={`${img.category} skincare result`} className={`w-full object-cover transition duration-700 group-hover:scale-110 ${i % 2 ? 'h-96' : 'h-72'}`} />
           <p className="p-4 font-semibold text-cocoa">{img.category}</p>
         </motion.button>)}
       </div>
     </div>
-    <AnimatePresence>{lightbox && <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="fixed inset-0 z-[80] grid place-items-center bg-cocoa/80 p-5" onClick={() => setLightbox(null)}><button aria-label="Close lightbox" className="absolute right-6 top-6 text-white"><X/></button><img src={lightbox.src} alt="Expanded gallery result" className="max-h-[85vh] rounded-[2rem] object-contain" /></motion.div>}</AnimatePresence>
+    <AnimatePresence>{lightbox && <motion.div initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} className="fixed inset-0 z-80 grid place-items-center bg-cocoa/80 p-5" onClick={() => setLightbox(null)}><button aria-label="Close lightbox" className="absolute right-6 top-6 text-white"><X/></button><img src={lightbox.src} alt="Expanded gallery result" className="max-h-[85vh] rounded-4xl object-contain" /></motion.div>}</AnimatePresence>
   </section>
 }
 
@@ -180,7 +180,7 @@ function FAQ() {
 }
 
 function Contact() {
-  return <section id="contact" className="bg-white py-24"><div className="mx-auto grid max-w-7xl gap-10 px-5 lg:grid-cols-2"><div><SectionTitle eyebrow="Visit" title="Contact KHALESSIINTEXAS" text="Texas, USA. Monday - Saturday. Sunday Closed." /><div className="grid gap-4"><p className="glass rounded-3xl p-5"><MapPin className="mr-3 inline text-gold"/>Texas, United States</p><p className="glass rounded-3xl p-5"><Phone className="mr-3 inline text-gold"/>+1 (000) 000-0000</p><p className="glass rounded-3xl p-5"><Mail className="mr-3 inline text-gold"/>hello@khalessiintexas.com</p></div></div><iframe title="Texas map" className="min-h-[460px] w-full rounded-[2.5rem] shadow-2xl" loading="lazy" src="https://www.google.com/maps?q=Texas,%20USA&output=embed"></iframe></div></section>
+  return <section id="contact" className="bg-white py-24"><div className="mx-auto grid max-w-7xl gap-10 px-5 lg:grid-cols-2"><div><SectionTitle eyebrow="Visit" title="Contact BESITOSLASHSPA" text="Texas, USA. Monday - Saturday. Sunday Closed." /><div className="grid gap-4"><p className="glass rounded-3xl p-5"><MapPin className="mr-3 inline text-gold"/>Edinburg ,Texas, United States</p><p className="glass rounded-3xl p-5"><Phone className="mr-3 inline text-gold"/>+1 (956) 713-3475</p><p className="glass rounded-3xl p-5"><Mail className="mr-3 inline text-gold"/>besitoslashandspa@gmail.com</p></div></div><iframe className='rounded-xl' src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d114410.89869299272!2d-98.24462549239075!3d26.347843983850865!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x8665a2223e8635c3%3A0x89ef181150dac144!2sEdinburg%2C%20TX%2C%20USA!5e0!3m2!1sen!2ssa!4v1780671080530!5m2!1sen!2ssa" width="600" height="600"  allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe></div></section>
 }
 
 function Footer() {

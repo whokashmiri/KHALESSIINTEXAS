@@ -34,7 +34,7 @@ body {
 .gold-gradient { background: linear-gradient(135deg, #f5dfaa, #b99555, #fff4cf); }
 .text-gradient {
   background: linear-gradient(135deg, #8a6a2d, #d8b975, #6f4e22);
-  -webkit-background-clip: text;
+  -webkit-background-clip : text;
   color: transparent;
 }
 .luxury-bg {

@@ -15,18 +15,18 @@ export const gallery = [
   { category: 'Anti-Aging', src: 'https://images.unsplash.com/photo-1515377905703-c4788e51af15?auto=format&fit=crop&w=900&q=80' },
   { category: 'Brightening', src: 'https://images.unsplash.com/photo-1596755389378-c31d21fd1273?auto=format&fit=crop&w=900&q=80' },
   { category: 'Chemical Peels', src: 'https://images.unsplash.com/photo-1616394584738-fc6e612e71b9?auto=format&fit=crop&w=900&q=80' },
-  { category: 'Microneedling', src: 'https://images.unsplash.com/photo-1629198716082-051d7cf7f48c?auto=format&fit=crop&w=900&q=80' },
+  // { category: 'Microneedling', src: 'https://images.unsplash.com/photo-1629198716082-051d7cf7f48c?auto=format&fit=crop&w=900&q=80' },
   { category: 'Hydration', src: 'https://images.unsplash.com/photo-1552693673-1bf958298935?auto=format&fit=crop&w=900&q=80' },
   { category: 'Acne', src: 'https://images.unsplash.com/photo-1600334129128-685c5582fd35?auto=format&fit=crop&w=900&q=80' },
   { category: 'Brightening', src: 'https://images.unsplash.com/photo-1560750588-73207b1ef5b8?auto=format&fit=crop&w=900&q=80' },
 ]
 
 export const socials = [
-  { name: 'Instagram', username: '@KhalessiInTexas', url: 'https://instagram.com/khalessiintexas', icon: Camera },
-  { name: 'TikTok', username: '@KhalessiInTexas', url: 'https://www.tiktok.com/@khalessiintexas', icon: Music2 },
-  { name: 'Facebook', username: 'Khalessi In Texas', url: 'https://facebook.com/khalessiintexas', icon: Users },
-  { name: 'YouTube', username: '@KhalessiInTexas', url: 'https://youtube.com/@khalessiintexas', icon: PlayCircle },
-  { name: 'Pinterest', username: '@KhalessiInTexas', url: 'https://pinterest.com/khalessiintexas', icon: Pin },
+  { name: 'Instagram', username: '@besitos_lash_spa', url: 'https://instagram.com/besitos_lash_spa', icon: Camera },
+  { name: 'TikTok', username: '@besitos.lash.spa', url: 'https://www.tiktok.com/@besitos.lash.spa', icon: Music2 },
+  { name: 'Facebook', username: '@BesitosLashSpa', url: 'https://facebook.com/BesitosLashSpa', icon: Users },
+  { name: 'YouTube', username: '@BesitosLashSpa', url: 'https://youtube.com/@besitoslashspa', icon: PlayCircle },
+  { name: 'Pinterest', username: '@BesitosLashSpa', url: 'https://pinterest.com/besitoslashspa', icon: Pin },
 ]
 
 export const testimonials = [
