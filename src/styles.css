@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300..700;1,300..700&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@300;400;500;600;700&display=swap');
+
+
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Cormorant Garamond", Georgia, serif;
+  --font-body: "Inter", system-ui, sans-serif;
+  --color-ivory: #fffaf1;
+  --color-cream: #f7efe3;
+  --color-champagne: #d8b975;
+  --color-gold: #b99555;
+  --color-blush: #efd1ca;
+  --color-cocoa: #4d3a32;
+  --color-softbrown: #8a7468;
+}
+
+html { scroll-behavior: smooth; }
+body {
+  margin: 0;
+  font-family: var(--font-body);
+  color: #4d3a32;
+  background: #fffaf1;
+  cursor: none;
+}
+::selection { background: #d8b975; color: white; }
+.glass {
+  background: rgba(255,255,255,.52);
+  backdrop-filter: blur(20px);
+  border: 1px solid rgba(216,185,117,.28);
+  box-shadow: 0 24px 80px rgba(77,58,50,.08);
+}
+.gold-gradient { background: linear-gradient(135deg, #f5dfaa, #b99555, #fff4cf); }
+.text-gradient {
+  background: linear-gradient(135deg, #8a6a2d, #d8b975, #6f4e22);
+  -webkit-background-clip: text;
+  color: transparent;
+}
+.luxury-bg {
+  background:
+    radial-gradient(circle at 18% 18%, rgba(239,209,202,.42), transparent 28%),
+    radial-gradient(circle at 82% 8%, rgba(216,185,117,.28), transparent 25%),
+    linear-gradient(135deg, #fffaf1 0%, #f7efe3 55%, #fff 100%);
+}
+.no-scrollbar::-webkit-scrollbar { display: none; }
+.no-scrollbar { -ms-overflow-style: none; scrollbar-width: none; }
+button, a, input, textarea, select { cursor: none; }
+@media (max-width: 768px) { body, button, a, input, textarea, select { cursor: auto; } }
